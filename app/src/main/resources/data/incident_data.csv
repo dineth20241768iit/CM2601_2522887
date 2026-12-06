@@ -1,1 +1,2 @@
-animal_type	condition	approximate_location	Number_of_animals_involved	Immedeate_danger	Special_requirements	Reporter_contact_details
+animal_type,condition,approximate_location,Number_of_animals_involved,Immedeate_danger,Special_requirements,Reporter_contact_details
+type_1,broken_bones
